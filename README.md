@@ -1,36 +1,30 @@
 <div align="center">
 
-# JOSEXS
+<img src="./images/profile-header.svg" alt="JOSEXS — Independent Developer · Product Builder" width="100%">
 
-### INDEPENDENT DEVELOPER · PRODUCT BUILDER
-
-**Building things. Solving problems. Figuring out what's next.**
-
-[![Location](https://img.shields.io/badge/BASED_IN-Spain-171717?style=flat-square&labelColor=CC0000)](https://github.com/josexs)
-[![Since](https://img.shields.io/badge/BUILDING_SINCE-2016-171717?style=flat-square&labelColor=CC0000)](https://github.com/josexs)
-[![Website](https://img.shields.io/badge/WEBSITE-josexs.github.io-171717?style=flat-square&logo=githubpages&logoColor=white)](https://josexs.github.io/)
+[**PORTFOLIO ↗**](https://josexs.github.io/) &nbsp; / &nbsp; [**LINKEDIN ↗**](https://www.linkedin.com/in/jose-xs-gomez/) &nbsp; / &nbsp; [**NPM ↗**](https://www.npmjs.com/~josexs)
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## 01 / THE SHORT VERSION
 
-I'm a self-taught developer from Spain who enjoys turning ideas into useful software.
+I'm a self-taught developer from Spain, building software since 2016.
 
-I work across the stack, from application development to infrastructure. Most of my time goes into building independent products, exploring new technologies and creating tools that make development a little better.
+I like taking things from an idea to something real: shaping the product, making technical decisions, building across the stack and keeping things running once they're out in the world.
 
-I started building software in 2016. Still curious. Still shipping.
+Most of all, I enjoy solving problems, learning by building and making useful things.
 
 ## 02 / CURRENTLY BUILDING
 
-### XSMUSIC
+### [XSMUSIC](https://xsmusic.es) <sup>↗</sup>
 
-An independent platform for electronic music.
+**An independent platform for electronic music.**
 
-A long-running side project built from the ground up — bringing together music discovery, artists, clubs and events. It's where I explore product development, architecture, data and the realities of running a software product.
+A product built from the ground up to bring artists, clubs, events and music discovery together. It's an ongoing exercise in product engineering: data, architecture, application development, infrastructure and the day-to-day work of running a real service.
 
-<sub>INDEPENDENT PRODUCT · ELECTRONIC MUSIC · ONGOING</sub>
+<sub>INDEPENDENT PRODUCT &nbsp;·&nbsp; ELECTRONIC MUSIC &nbsp;·&nbsp; ONGOING</sub>
 
 ## 03 / SELECTED WORK
 
@@ -38,70 +32,81 @@ A long-running side project built from the ground up — bringing together music
   <tr>
     <td width="50%" valign="top">
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
-        <img src="images/xstheme.png" alt="XSTheme preview" width="100%">
+        <img src="./images/xstheme.png" alt="XSTheme preview" width="100%">
       </a>
-      <h3>XS THEME</h3>
-      A dark Visual Studio Code theme with red accents, made for everyday coding.
+      <h3>01 — XS THEME</h3>
+      A dark Visual Studio Code theme with red accents, designed for everyday use.
       <br><br>
-      <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">VIEW ON MARKETPLACE ↗</a>
-      ·
+      <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">MARKETPLACE ↗</a>
+      &nbsp;·&nbsp;
       <a href="https://github.com/josexs/vscode-xstheme">SOURCE ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.npmjs.com/package/josexs">
-        <img src="images/npx_josexs.gif" alt="josexs npm package demo" width="100%">
+      <a href="https://github.com/josexs/router-cli">
+        <img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="100%">
       </a>
-      <h3>JOSEXS CLI</h3>
-      A small collection of command-line utilities published on npm.
+      <h3>02 — ROUTER CLI</h3>
+      A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
       <br><br>
-      <a href="https://www.npmjs.com/package/josexs">VIEW ON NPM ↗</a>
-      ·
-      <a href="https://github.com/josexs?tab=repositories">MORE PROJECTS ↗</a>
+      <a href="https://github.com/josexs/router-cli">VIEW REPOSITORY ↗</a>
     </td>
   </tr>
 </table>
 
 ## 04 / TOOLBOX
 
-**LANGUAGES**
+<table>
+  <tr>
+    <td width="25%" valign="top"><sub>LANGUAGES</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-202020?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
+      <img src="https://img.shields.io/badge/JavaScript-202020?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
+      <img src="https://img.shields.io/badge/Rust-202020?style=flat-square&logo=rust&logoColor=CE412B" alt="Rust">
+      <img src="https://img.shields.io/badge/SQL-202020?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL">
+      <img src="https://img.shields.io/badge/Bash-202020?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>APPLICATIONS</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/Angular-202020?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular">
+      <img src="https://img.shields.io/badge/FastAPI-202020?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Node.js-202020?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>INFRASTRUCTURE</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-202020?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
+      <img src="https://img.shields.io/badge/Docker-202020?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+      <img src="https://img.shields.io/badge/Traefik-202020?style=flat-square&logo=traefikproxy&logoColor=24A1C1" alt="Traefik">
+      <img src="https://img.shields.io/badge/GitHub_Actions-202020?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>DATA</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/MongoDB-202020?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB">
+      <img src="https://img.shields.io/badge/Redis-202020?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis">
+    </td>
+  </tr>
+</table>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=3776AB)
-![Rust](https://img.shields.io/badge/Rust-171717?style=flat-square&logo=rust&logoColor=CE412B)
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-171717?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Bash](https://img.shields.io/badge/Bash-171717?style=flat-square&logo=gnubash&logoColor=4EAA25)
+## 05 / INTERESTS
 
-**FRAMEWORKS & PLATFORMS**
-
-![Angular](https://img.shields.io/badge/Angular-171717?style=flat-square&logo=angular&logoColor=DD0031)
-![FastAPI](https://img.shields.io/badge/FastAPI-171717?style=flat-square&logo=fastapi&logoColor=009688)
-![Node.js](https://img.shields.io/badge/Node.js-171717?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Dioxus](https://img.shields.io/badge/Dioxus-171717?style=flat-square&logo=rust&logoColor=CE412B)
-
-**INFRASTRUCTURE & DATA**
-
-![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-171717?style=flat-square&logo=linux&logoColor=FCC624)
-![MongoDB](https://img.shields.io/badge/MongoDB-171717?style=flat-square&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-171717?style=flat-square&logo=redis&logoColor=FF4438)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Traefik](https://img.shields.io/badge/Traefik-171717?style=flat-square&logo=traefikproxy&logoColor=24A1C1)
-
-## 05 / WHAT I'M INTO
-
+- Product engineering and software architecture
 - AI-assisted development and practical AI systems
-- Software architecture and product engineering
 - Developer experience, CLI tools and automation
-- Self-hosted infrastructure and open-source software
+- Linux, self-hosting and infrastructure
 
 ---
 
 <div align="center">
 
-**LESS TALK. MORE BUILD.**
+### LESS TALK. MORE BUILD.
 
-[WEBSITE](https://josexs.github.io/) &nbsp; / &nbsp; [GITHUB](https://github.com/josexs) &nbsp; / &nbsp; [NPM](https://www.npmjs.com/package/josexs)
+[PORTFOLIO](https://josexs.github.io/) &nbsp; / &nbsp; [GITHUB](https://github.com/josexs) &nbsp; / &nbsp; [LINKEDIN](https://www.linkedin.com/in/jose-xs-gomez/)
 
 <sub>© JOSEXS · BUILT WITH CURIOSITY.</sub>
 
