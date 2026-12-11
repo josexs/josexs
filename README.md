@@ -16,44 +16,48 @@ I like taking things from an idea to something real: shaping the product, making
 
 Most of all, I enjoy solving problems, learning by building and making useful things.
 
-## 02 / CURRENTLY BUILDING
-
-### [XSMUSIC](https://xsmusic.es) <sup>↗</sup>
-
-**An independent platform for electronic music.**
-
-A product built from the ground up to bring artists, clubs, events and music discovery together. It's an ongoing exercise in product engineering: data, architecture, application development, infrastructure and the day-to-day work of running a real service.
-
-<sub>INDEPENDENT PRODUCT &nbsp;·&nbsp; ELECTRONIC MUSIC &nbsp;·&nbsp; ONGOING</sub>
-
-## 03 / SELECTED WORK
+## 02 / SELECTED WORK
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <h3>01 — XSMUSIC</h3>
+      <strong>Independent electronic music platform.</strong>
+      <br><br>
+      A product built from the ground up, bringing artists, clubs, events and music discovery together. Ongoing product engineering across application development, data, architecture and infrastructure.
+      <br><br>
+      <a href="https://xsmusic.es">VISIT XSMUSIC ↗</a>
+      <br><br>
+      <sub>PRODUCT · MUSIC · FULL-STACK</sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
         <img src="./images/xstheme.png" alt="XSTheme preview" width="100%">
       </a>
-      <h3>01 — XS THEME</h3>
+      <h3>02 — XS THEME</h3>
       A dark Visual Studio Code theme with red accents, designed for everyday use.
       <br><br>
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">MARKETPLACE ↗</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/josexs/vscode-xstheme">SOURCE ↗</a>
+      <br><br>
+      <sub>OPEN SOURCE · DEVELOPER TOOLS</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/josexs/router-cli">
         <img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="100%">
       </a>
-      <h3>02 — ROUTER CLI</h3>
+      <h3>03 — ROUTER CLI</h3>
       A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
       <br><br>
       <a href="https://github.com/josexs/router-cli">VIEW REPOSITORY ↗</a>
+      <br><br>
+      <sub>CLI · AUTOMATION · NETWORKING</sub>
     </td>
   </tr>
 </table>
 
-## 04 / TOOLBOX
+## 03 / TOOLBOX
 
 <table>
   <tr>
@@ -93,7 +97,7 @@ A product built from the ground up to bring artists, clubs, events and music dis
   </tr>
 </table>
 
-## 05 / INTERESTS
+## 04 / INTERESTS
 
 - Product engineering and software architecture
 - AI-assisted development and practical AI systems
