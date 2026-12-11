@@ -1,113 +1,58 @@
 # JoseXS
 
-¡Hola! soy un desarrollador full-stack de Madrid (España). Dedicado al desarrollo desde 2016, he sido autodidacta en cuanto a mi formacion, aunque anteriormente me dedicaba a la rama de sistemas.
+**Independent Developer · Product Builder**
 
-Puedes ver mi nueva pagina web en [josexs.github.io](https://josexs.github.io/)
+Building software products, developer tools, automation and AI-powered systems.
 
-## ¿Con que estoy ahora?
-A nivel personal me encuentro con el desarrollo de **XSMusic**, un proyecto que consta de 3 aplicaciones (API, APP, ADMIN). El frontal desarrollado en Angular y el backend con Python (FastApi)
+Based in Spain 🇪🇸 · Building software since 2016.
 
-## Skills
+---
 
-### Lenguajes
+## What I'm building
 
-![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white) ![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white) ![](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) 
+### XSMusic
+An independent platform focused on electronic music. A product I'm building across its frontend, backend, administration tools, data and infrastructure.
 
-### Frameworks
+### XS Home Brain
+A personal AI assistant built around conversational agents and integrations with Home Assistant. Exploring practical ways to bring AI, automation and the smart home together.
 
-![](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white) ![](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=Capacitor&logoColor=white) ![](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white) ![](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) ![](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge) ![](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+### Developer tools
+Small tools, CLI workflows and experiments that make everyday development better — including work with Rust, automation and developer experience.
 
-### Bases de datos
+---
 
-![](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+## Technology
 
-### Varios
-#### Paquete NodeJS josexs
+**Languages**  
+TypeScript · Python · Rust · JavaScript · SQL · Bash
 
-[![npx josexs](images/npx_josexs.gif)](https://www.npmjs.com/package/josexs)
+**Application development**  
+Angular · FastAPI · Node.js · Dioxus
 
-#### Diseño VS Code dark con tonos rojos
+**Infrastructure & data**  
+Docker · Linux · MongoDB · Redis · Traefik · GitHub Actions
 
-[![XSTheme](images/xstheme.png)](https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme)
+---
 
-### Ultimas publicaciones
-<!-- BLOG-POST-LIST:START -->
-- [Translate with alias](https://dev.to/josexs/translate-with-alias-2m9k)
-- [Scraping maps.race](https://dev.to/josexs/scraping-race-7o3)
-- [Mis utilidades en MacOS](https://dev.to/josexs/mis-utilidades-en-macos-4j6h)
-- [Prettier y Husky](https://dev.to/josexs/prettier-y-husky-1od)
-<!-- BLOG-POST-LIST:END -->
+## Selected work
 
-### Mas informacion
+- **[XSTheme](https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme)** — A dark Visual Studio Code theme with red accents.  
+  [Source code](https://github.com/josexs/vscode-xstheme)
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C725%20hrs%205%20mins-blue?style=flat)
+- **[More projects on GitHub](https://github.com/josexs?tab=repositories)** — Experiments, tools and things built along the way.
 
-![Profile Views](http://img.shields.io/badge/Visitas%20al%20perfil-0-blue?style=flat)
+---
 
-**🐱 Mis datos de GitHub** 
+## Beyond code
 
-> 📦 176.7 kB Almacenamiento de GitHub utilizado 
- > 
-> 🏆 3,692 Contribuciones durante el año 2026
- > 
-> 💼 Abierto a contratación
- > 
-> 📜 13 Repositorios Públicos 
- > 
-> 🔑 17 Repositorios Privados 
- > 
-**Soy diurno 🐤** 
+I'm curious by nature and enjoy turning ideas into working software. I like understanding how things work, experimenting with technology and building the tools I wish already existed.
 
-```text
-🌞 Mañana                 41816 commits       ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.08 % 
-🌆 Día                    110971 commits      ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   37.36 % 
-🌃 Tarde                  115525 commits      ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   38.89 % 
-🌙 Noche                  28714 commits       ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   09.67 % 
-```
-📅 **Soy más productivo los Sábado** 
+> Building things that solve problems.
 
-```text
-Lunes                    43208 commits       ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.55 % 
-Martes                   38763 commits       ⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   13.05 % 
-Miércoles                38032 commits       ⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   12.80 % 
-Jueves                   33132 commits       ⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   11.15 % 
-Viernes                  46630 commits       ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   15.70 % 
-Sábado                   54053 commits       ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   18.20 % 
-Domingo                  43208 commits       ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.55 % 
-```
+---
 
+## Find me
 
-📊 **Esta semana me dediqué a** 
-
-```text
-💬 Lenguajes: 
-Sin actividad registrada esta semana
-
-🔥 Editores: 
-Sin actividad registrada esta semana
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**Programo principalmente en TypeScript** 
-
-```text
-TypeScript               14 repos            ⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   38.89 % 
-JavaScript               8 repos             ⬛⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   22.22 % 
-Shell                    7 repos             ⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   19.44 % 
-Python                   4 repos             ⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   11.11 % 
-Markdown                 1 repo              ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   02.78 % 
-```
-
-
-
-
- Last Updated on 01/11/2026 04:10:42 UTC
-<!--END_SECTION:waka-->
-
-
+- [Website](https://josexs.github.io/)
+- [GitHub](https://github.com/josexs)
+- [npm](https://www.npmjs.com/package/josexs)
