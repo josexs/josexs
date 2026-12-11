@@ -1,6 +1,6 @@
 <div align="center">
 
-# JOSEXS<span style="color:#CC0000">_</span>
+# JOSEXS
 
 ### INDEPENDENT DEVELOPER · PRODUCT BUILDER
 
@@ -24,7 +24,7 @@ I started building software in 2016. Still curious. Still shipping.
 
 ## 02 / CURRENTLY BUILDING
 
-### XSMUSIC<span style="color:#CC0000">_</span>
+### XSMUSIC
 
 An independent platform for electronic music.
 
@@ -40,7 +40,7 @@ A long-running side project built from the ground up — bringing together music
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
         <img src="images/xstheme.png" alt="XSTheme preview" width="100%">
       </a>
-      <h3>XS THEME<span style="color:#CC0000">_</span></h3>
+      <h3>XS THEME</h3>
       A dark Visual Studio Code theme with red accents, made for everyday coding.
       <br><br>
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">VIEW ON MARKETPLACE ↗</a>
@@ -51,7 +51,7 @@ A long-running side project built from the ground up — bringing together music
       <a href="https://www.npmjs.com/package/josexs">
         <img src="images/npx_josexs.gif" alt="josexs npm package demo" width="100%">
       </a>
-      <h3>JOSEXS CLI<span style="color:#CC0000">_</span></h3>
+      <h3>JOSEXS CLI</h3>
       A small collection of command-line utilities published on npm.
       <br><br>
       <a href="https://www.npmjs.com/package/josexs">VIEW ON NPM ↗</a>
