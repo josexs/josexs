@@ -20,7 +20,7 @@ Most of all, I enjoy solving problems, learning by building and making useful th
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>01 — XSMUSIC</h3>
       <strong>Independent electronic music platform.</strong>
       <br><br>
@@ -30,7 +30,7 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <br><br>
       <sub>PRODUCT · MUSIC · FULL-STACK</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>02 — CAOS EN LA MESA</h3>
       <strong>Real-time party card game for 2–10 players.</strong>
       <br><br>
@@ -42,7 +42,9 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <br><br>
       <sub>GAME · REAL-TIME · TYPESCRIPT</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>03 — NOMECONTROLES</h3>
       <strong>Spain traffic panel with live DGT data.</strong>
       <br><br>
@@ -54,9 +56,7 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <br><br>
       <sub>DATA · MAPS · TYPESCRIPT</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
         <img src="./images/xstheme.png" alt="XSTheme preview" width="100%">
       </a>
@@ -69,7 +69,9 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <br><br>
       <sub>OPEN SOURCE · DEVELOPER TOOLS</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/josexs/router-cli">
         <img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="100%">
       </a>
@@ -80,7 +82,7 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <br><br>
       <sub>CLI · AUTOMATION · NETWORKING</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>06 — MORE</h3>
       Small tools, scrapers and experiments in Python and JavaScript.
       <br><br>
