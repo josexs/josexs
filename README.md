@@ -18,6 +18,8 @@ Most of all, I enjoy solving problems, learning by building and making useful th
 
 ## 02 / SELECTED WORK
 
+<a href="https://xsmusic.es"><img src="./images/xsmusic.png" alt="XSMusic" width="100%"></a>
+
 ### 01 — XSMUSIC
 
 **Independent electronic music platform.**
@@ -28,6 +30,8 @@ A product built from the ground up, bringing artists, clubs, events and music di
 
 <sub>PRODUCT · MUSIC · FULL-STACK</sub>
 
+<a href="https://questions-web-zeta.vercel.app/#/"><img src="./images/caos.png" alt="Caos en la Mesa" width="100%"></a>
+
 ### 02 — CAOS EN LA MESA
 
 **Real-time party card game for 2–10 players.**
@@ -37,6 +41,8 @@ A web game with no sign-up, built for playing with friends in the same room or f
 [PLAY ↗](https://questions-web-zeta.vercel.app/#/) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/questions-app)
 
 <sub>GAME · REAL-TIME · TYPESCRIPT</sub>
+
+<a href="https://nomecontroles-web.vercel.app/"><img src="./images/nomecontroles.png" alt="nomecontroles" width="100%"></a>
 
 ### 03 — NOMECONTROLES
 
