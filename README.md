@@ -18,65 +18,32 @@ Most of all, I enjoy solving problems, learning by building and making useful th
 
 ## 02 / SELECTED WORK
 
-<a href="https://xsmusic.es"><img src="./images/xsmusic.png" alt="XSMusic" width="100%"></a>
-
-### 01 — XSMUSIC
-
-**Independent electronic music platform.**
-
-A product built from the ground up, bringing artists, clubs, events and music discovery together. Ongoing product engineering across application development, data, architecture and infrastructure.
-
-[VISIT XSMUSIC ↗](https://xsmusic.es)
-
-<sub>PRODUCT · MUSIC · FULL-STACK</sub>
-
-<a href="https://questions-web-zeta.vercel.app/#/"><img src="./images/caos.png" alt="Caos en la Mesa" width="100%"></a>
-
-### 02 — CAOS EN LA MESA
-
-**Real-time party card game for 2–10 players.**
-
-A web game with no sign-up, built for playing with friends in the same room or from anywhere. Live rooms, voting and results in real time.
-
-[PLAY ↗](https://questions-web-zeta.vercel.app/#/) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/questions-app)
-
-<sub>GAME · REAL-TIME · TYPESCRIPT</sub>
-
-<a href="https://nomecontroles-web.vercel.app/"><img src="./images/nomecontroles.png" alt="nomecontroles" width="100%"></a>
-
-### 03 — NOMECONTROLES
-
-**Spain traffic panel with live DGT data.**
-
-Incidents, cameras, radars and routes in one anonymous panel, no sign-up needed.
-
-[OPEN PANEL ↗](https://nomecontroles-web.vercel.app/) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/nomecontroles)
-
-<sub>DATA · MAPS · TYPESCRIPT</sub>
-
-### 04 — XS THEME
-
-A dark Visual Studio Code theme with red accents, designed for everyday use.
-
-[MARKETPLACE ↗](https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/vscode-xstheme)
-
-<sub>OPEN SOURCE · DEVELOPER TOOLS</sub>
-
-### 05 — ROUTER CLI
-
-A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
-
-[VIEW REPOSITORY ↗](https://github.com/josexs/router-cli)
-
-<sub>CLI · AUTOMATION · NETWORKING</sub>
-
-### 06 — MORE
-
-Small tools, scrapers and experiments in Python and JavaScript.
-
-[ALL REPOSITORIES ↗](https://github.com/josexs?tab=repositories)
-
-<sub>OPEN SOURCE · EXPERIMENTS</sub>
+<table>
+  <tr>
+    <td width="220" valign="top"><a href="https://xsmusic.es"><img src="./images/xsmusic.png" alt="XSMusic" width="220"></a></td>
+    <td valign="top"><strong>01 — XSMUSIC</strong><br>Independent electronic music platform for artists, clubs, events and sets.<br><a href="https://xsmusic.es">VISIT XSMUSIC ↗</a><br><sub>PRODUCT · MUSIC · FULL-STACK</sub></td>
+  </tr>
+  <tr>
+    <td width="220" valign="top"><a href="https://questions-web-zeta.vercel.app/#/"><img src="./images/caos.png" alt="Caos en la Mesa" width="220"></a></td>
+    <td valign="top"><strong>02 — CAOS EN LA MESA</strong><br>Real-time party card game for 2–10 players, no sign-up needed.<br><a href="https://questions-web-zeta.vercel.app/#/">PLAY ↗</a> &nbsp;·&nbsp; <a href="https://github.com/josexs/questions-app">SOURCE ↗</a><br><sub>GAME · REAL-TIME · TYPESCRIPT</sub></td>
+  </tr>
+  <tr>
+    <td width="220" valign="top"><a href="https://nomecontroles-web.vercel.app/"><img src="./images/nomecontroles.png" alt="nomecontroles" width="220"></a></td>
+    <td valign="top"><strong>03 — NOMECONTROLES</strong><br>Spain traffic panel with live DGT incidents, cameras, radars and routes.<br><a href="https://nomecontroles-web.vercel.app/">OPEN PANEL ↗</a> &nbsp;·&nbsp; <a href="https://github.com/josexs/nomecontroles">SOURCE ↗</a><br><sub>DATA · MAPS · TYPESCRIPT</sub></td>
+  </tr>
+  <tr>
+    <td width="220" valign="top"><a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme"><img src="./images/xstheme.png" alt="XSTheme preview" width="220"></a></td>
+    <td valign="top"><strong>04 — XS THEME</strong><br>Dark Visual Studio Code theme with red accents for everyday use.<br><a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">MARKETPLACE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/josexs/vscode-xstheme">SOURCE ↗</a><br><sub>OPEN SOURCE · DEVELOPER TOOLS</sub></td>
+  </tr>
+  <tr>
+    <td width="220" valign="top"><a href="https://github.com/josexs/router-cli"><img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="220"></a></td>
+    <td valign="top"><strong>05 — ROUTER CLI</strong><br>Command-line tool for working with TP-Link routers from the terminal.<br><a href="https://github.com/josexs/router-cli">VIEW REPOSITORY ↗</a><br><sub>CLI · AUTOMATION · NETWORKING</sub></td>
+  </tr>
+  <tr>
+    <td width="220" valign="top"></td>
+    <td valign="top"><strong>06 — MORE</strong><br>Small tools, scrapers and experiments in Python and JavaScript.<br><a href="https://github.com/josexs?tab=repositories">ALL REPOSITORIES ↗</a><br><sub>OPEN SOURCE · EXPERIMENTS</sub></td>
+  </tr>
+</table>
 
 ## 03 / TOOLBOX
 
