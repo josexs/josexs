@@ -18,80 +18,59 @@ Most of all, I enjoy solving problems, learning by building and making useful th
 
 ## 02 / SELECTED WORK
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 — XSMUSIC</h3>
-      <strong>Independent electronic music platform.</strong>
-      <br><br>
-      A product built from the ground up, bringing artists, clubs, events and music discovery together. Ongoing product engineering across application development, data, architecture and infrastructure.
-      <br><br>
-      <a href="https://xsmusic.es">VISIT XSMUSIC ↗</a>
-      <br><br>
-      <sub>PRODUCT · MUSIC · FULL-STACK</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 — CAOS EN LA MESA</h3>
-      <strong>Real-time party card game for 2–10 players.</strong>
-      <br><br>
-      A web game with no sign-up, built for playing with friends in the same room or from anywhere. Live rooms, voting and results in real time.
-      <br><br>
-      <a href="https://questions-web-zeta.vercel.app/#/">PLAY ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/josexs/questions-app">SOURCE ↗</a>
-      <br><br>
-      <sub>GAME · REAL-TIME · TYPESCRIPT</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 — NOMECONTROLES</h3>
-      <strong>Spain traffic panel with live DGT data.</strong>
-      <br><br>
-      Incidents, cameras, radars and routes in one anonymous panel, no sign-up needed.
-      <br><br>
-      <a href="https://nomecontroles-web.vercel.app/">OPEN PANEL ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/josexs/nomecontroles">SOURCE ↗</a>
-      <br><br>
-      <sub>DATA · MAPS · TYPESCRIPT</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
-        <img src="./images/xstheme.png" alt="XSTheme preview" width="100%">
-      </a>
-      <h3>04 — XS THEME</h3>
-      A dark Visual Studio Code theme with red accents, designed for everyday use.
-      <br><br>
-      <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">MARKETPLACE ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/josexs/vscode-xstheme">SOURCE ↗</a>
-      <br><br>
-      <sub>OPEN SOURCE · DEVELOPER TOOLS</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/josexs/router-cli">
-        <img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="100%">
-      </a>
-      <h3>05 — ROUTER CLI</h3>
-      A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
-      <br><br>
-      <a href="https://github.com/josexs/router-cli">VIEW REPOSITORY ↗</a>
-      <br><br>
-      <sub>CLI · AUTOMATION · NETWORKING</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>06 — MORE</h3>
-      Small tools, scrapers and experiments in Python and JavaScript.
-      <br><br>
-      <a href="https://github.com/josexs?tab=repositories">ALL REPOSITORIES ↗</a>
-      <br><br>
-      <sub>OPEN SOURCE · EXPERIMENTS</sub>
-    </td>
-  </tr>
-</table>
+### 01 — XSMUSIC
+
+**Independent electronic music platform.**
+
+A product built from the ground up, bringing artists, clubs, events and music discovery together. Ongoing product engineering across application development, data, architecture and infrastructure.
+
+[VISIT XSMUSIC ↗](https://xsmusic.es)
+
+<sub>PRODUCT · MUSIC · FULL-STACK</sub>
+
+### 02 — CAOS EN LA MESA
+
+**Real-time party card game for 2–10 players.**
+
+A web game with no sign-up, built for playing with friends in the same room or from anywhere. Live rooms, voting and results in real time.
+
+[PLAY ↗](https://questions-web-zeta.vercel.app/#/) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/questions-app)
+
+<sub>GAME · REAL-TIME · TYPESCRIPT</sub>
+
+### 03 — NOMECONTROLES
+
+**Spain traffic panel with live DGT data.**
+
+Incidents, cameras, radars and routes in one anonymous panel, no sign-up needed.
+
+[OPEN PANEL ↗](https://nomecontroles-web.vercel.app/) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/nomecontroles)
+
+<sub>DATA · MAPS · TYPESCRIPT</sub>
+
+### 04 — XS THEME
+
+A dark Visual Studio Code theme with red accents, designed for everyday use.
+
+[MARKETPLACE ↗](https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme) &nbsp;·&nbsp; [SOURCE ↗](https://github.com/josexs/vscode-xstheme)
+
+<sub>OPEN SOURCE · DEVELOPER TOOLS</sub>
+
+### 05 — ROUTER CLI
+
+A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
+
+[VIEW REPOSITORY ↗](https://github.com/josexs/router-cli)
+
+<sub>CLI · AUTOMATION · NETWORKING</sub>
+
+### 06 — MORE
+
+Small tools, scrapers and experiments in Python and JavaScript.
+
+[ALL REPOSITORIES ↗](https://github.com/josexs?tab=repositories)
+
+<sub>OPEN SOURCE · EXPERIMENTS</sub>
 
 ## 03 / TOOLBOX
 
