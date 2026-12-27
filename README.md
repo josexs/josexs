@@ -31,10 +31,36 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <sub>PRODUCT · MUSIC · FULL-STACK</sub>
     </td>
     <td width="33%" valign="top">
+      <h3>02 — CAOS EN LA MESA</h3>
+      <strong>Real-time party card game for 2–10 players.</strong>
+      <br><br>
+      A web game with no sign-up, built for playing with friends in the same room or from anywhere. Live rooms, voting and results in real time.
+      <br><br>
+      <a href="https://questions-web-zeta.vercel.app/#/">PLAY ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/josexs/questions-app">SOURCE ↗</a>
+      <br><br>
+      <sub>GAME · REAL-TIME · TYPESCRIPT</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 — NOMECONTROLES</h3>
+      <strong>Spain traffic panel with live DGT data.</strong>
+      <br><br>
+      Incidents, cameras, radars and routes in one anonymous panel, no sign-up needed.
+      <br><br>
+      <a href="https://nomecontroles-web.vercel.app/">OPEN PANEL ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/josexs/nomecontroles">SOURCE ↗</a>
+      <br><br>
+      <sub>DATA · MAPS · TYPESCRIPT</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">
         <img src="./images/xstheme.png" alt="XSTheme preview" width="100%">
       </a>
-      <h3>02 — XS THEME</h3>
+      <h3>04 — XS THEME</h3>
       A dark Visual Studio Code theme with red accents, designed for everyday use.
       <br><br>
       <a href="https://marketplace.visualstudio.com/items?itemName=JoseXS.xstheme">MARKETPLACE ↗</a>
@@ -47,12 +73,20 @@ Most of all, I enjoy solving problems, learning by building and making useful th
       <a href="https://github.com/josexs/router-cli">
         <img src="https://opengraph.githubassets.com/1/josexs/router-cli" alt="Router CLI repository preview" width="100%">
       </a>
-      <h3>03 — ROUTER CLI</h3>
+      <h3>05 — ROUTER CLI</h3>
       A command-line tool for working with TP-Link routers, built to make router operations easier from the terminal.
       <br><br>
       <a href="https://github.com/josexs/router-cli">VIEW REPOSITORY ↗</a>
       <br><br>
       <sub>CLI · AUTOMATION · NETWORKING</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>06 — MORE</h3>
+      Small tools, scrapers and experiments in Python and JavaScript.
+      <br><br>
+      <a href="https://github.com/josexs?tab=repositories">ALL REPOSITORIES ↗</a>
+      <br><br>
+      <sub>OPEN SOURCE · EXPERIMENTS</sub>
     </td>
   </tr>
 </table>
@@ -75,6 +109,7 @@ Most of all, I enjoy solving problems, learning by building and making useful th
     <td valign="top"><sub>APPLICATIONS</sub></td>
     <td>
       <img src="https://img.shields.io/badge/Angular-202020?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular">
+      <img src="https://img.shields.io/badge/NestJS-202020?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS">
       <img src="https://img.shields.io/badge/FastAPI-202020?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
       <img src="https://img.shields.io/badge/Node.js-202020?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
     </td>
