@@ -17,15 +17,14 @@ I like taking things from an idea to something real: shaping the product, making
 Most of all, I enjoy solving problems, learning by building and making useful things.
 
 ## 02 / SELECTED WORK
-
 <table>
   <tr>
     <td width="220" valign="top"><a href="https://xsmusic.es"><img src="./images/xsmusic.png" alt="XSMusic" width="220"></a></td>
     <td valign="top"><strong>01 — XSMUSIC</strong><br>Independent electronic music platform for artists, clubs, events and sets.<br><a href="https://xsmusic.es">VISIT XSMUSIC ↗</a><br><sub>PRODUCT · MUSIC · FULL-STACK</sub></td>
   </tr>
   <tr>
-    <td width="220" valign="top"><a href="https://questions-web-zeta.vercel.app/#/"><img src="./images/caos.png" alt="Caos en la Mesa" width="220"></a></td>
-    <td valign="top"><strong>02 — CAOS EN LA MESA</strong><br>Real-time party card game for 2–10 players, no sign-up needed.<br><a href="https://questions-web-zeta.vercel.app/#/">PLAY ↗</a> &nbsp;·&nbsp; <a href="https://github.com/josexs/questions-app">SOURCE ↗</a><br><sub>GAME · REAL-TIME · TYPESCRIPT</sub></td>
+    <td width="220" valign="top"><a href="https://caosenlamesa.vercel.app"><img src="./images/caos.png" alt="Caos en la Mesa" width="220"></a></td>
+    <td valign="top"><strong>02 — CAOS EN LA MESA</strong><br>Real-time party card game for 2–10 players, no sign-up needed.<br><a href="https://caosenlamesa.vercel.app">PLAY ↗</a> &nbsp;·&nbsp; <a href="https://github.com/josexs/caosenlamesa">SOURCE ↗</a><br><sub>GAME · REAL-TIME · TYPESCRIPT</sub></td>
   </tr>
   <tr>
     <td width="220" valign="top"><a href="https://nomecontroles-web.vercel.app/"><img src="./images/nomecontroles.png" alt="nomecontroles" width="220"></a></td>
